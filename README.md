@@ -61,22 +61,22 @@ todos sus datos, al seleccionar uno mostrar todos sus datos en pantalla
 
 8) **Reportes.** En una misma ventana se visualizan en diferentes pestañas:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) Historial por vehículo: se elige un vehículo y se muestra en una tabla todos sus movimientos
-(entradas, salidas, servicios &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;adicionales). Se debe poder ordenar por fecha/hora creciente o
-decreciente y tambien filtrar qué tipo de movimiento se &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;desea visualizar. También se puede
-exportar a un archivo .txt de nombre la matrícula (ej. “ABC123.txt”) en el mismo directorio &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;del
+a) Historial por vehículo: se elige un vehículo y se muestra en una tabla todos sus movimientos
+(entradas, salidas, servicios adicionales). Se debe poder ordenar por fecha/hora creciente o
+decreciente y tambien filtrar qué tipo de movimiento se desea visualizar. También se puede
+exportar a un archivo .txt de nombre la matrícula (ej. “ABC123.txt”) en el mismo directorio del
 proyecto y contiene cada línea presentada en la tabla.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) Grilla de movimientos. Se debe poder indicar una fecha y se muestra una grilla de botones con 4
-filas (horas 0-5:59, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6:00 a 11:59, 12:00 a 17:59 y 18:00 a 23:59) y 3 columnas (una para el día
-solicitado y otras dos para los dos días siguientes). &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Al presionar cada botón aparece en una
-ventana emergente el reporte ordenado por fecha/hora, de todos los movimientos &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;que hubo
+b) Grilla de movimientos. Se debe poder indicar una fecha y se muestra una grilla de botones con 4
+filas (horas 0-5:59, 6:00 a 11:59, 12:00 a 17:59 y 18:00 a 23:59) y 3 columnas (una para el día
+solicitado y otras dos para los dos días siguientes). Al presionar cada botón aparece en una
+ventana emergente el reporte ordenado por fecha/hora, de todos los movimientos que hubo
 (entrada, salida, servicio adicional) en ese período, indicando matrícula y tipo de movimiento.
-Cada botón de la &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;grilla debe tener color verde si tiene menos de 5 movimientos, amarillo de 5 a 8
-movimientos y rojo si son más de 8 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;movimientos.
+Cada botón de la grilla debe tener color verde si tiene menos de 5 movimientos, amarillo de 5 a 8
+movimientos y rojo si son más de 8 movimientos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) Estadísticas generales: servicios adicionales más utilizados, estadías más largas, empleados con la
-menor cantidad de &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;movimientos, clientes con mayor cantidad de vehículos.
+c) Estadísticas generales: servicios adicionales más utilizados, estadías más largas, empleados con la
+menor cantidad de movimientos, clientes con mayor cantidad de vehículos.
 
 9) **Recuperación de datos.** Al elegir Recuperar, se toman los datos del sistema que estén serializados en DATOS.ser
 y se sustituyen por los actuales, previa confirmación. Si no hay datos previos, se reinicia el sistema.
